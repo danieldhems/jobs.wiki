@@ -36,6 +36,6 @@ I'll add your name to the 'thank you' page in the app.
 $20 - Name and logo in 'thank you' section
 I'll add your name and logo to the 'thank you' page in the app.
 
-Team Members
+#Team Members
 
-dan.hems
+Only me so far (danieldhems)
